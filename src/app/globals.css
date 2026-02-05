@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#FFD646] text-black;
+  }
+}
+
+:root {
+  --primary: #FF8A00;
+  --secondary: #FFD646;
+  --accent: #FFFBEB;
+}
+
+/* Custom scrollbar for better matching with design */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-amber-200 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-amber-300;
+}
